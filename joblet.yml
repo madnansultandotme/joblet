@@ -1,0 +1,20 @@
+lint:
+  - echo "Running lint..."
+  - echo "Linting complete."
+
+test:
+  - echo "Running tests..."
+  - echo "Tests passed."
+
+build:
+  dev:
+    - echo "Building for development..."
+  prod:
+    - echo "Building for production..."
+
+full_ci:
+  - lint
+  - test
+  - echo "CI pipeline complete."
+
+
